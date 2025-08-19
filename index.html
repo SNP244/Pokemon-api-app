@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokémon API App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+  <div class="header-left">
+    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/poke-ball.png" alt="Pokémon App Logo" id="appLogo">
+    <h1>Pokémon API App</h1>
+  </div>
+  <div class="header-right">
+    <input type="text" id="searchInput" placeholder="Search Pokémon...">
+  </div>
+</header>
+
+  <main>
+     <div id="loading">
+  <div class="spinner"></div>
+  <p>Loading Pokémon...</p>
+</div>
+
+    <div id="error"></div>
+    <div id="data-container" class="grid"></div>
+  </main>
+
+  <div id="pokemonModal" class="modal">
+  <div class="modal-content">
+    <span id="closeModal" class="close">&times;</span>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+   <button id="backToTop" title="Go to top">⬆️</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
